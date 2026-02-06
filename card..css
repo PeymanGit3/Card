@@ -1,0 +1,119 @@
+h1{
+  text-align: center;
+  font-size: 40px;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  color:crimson;
+}
+body{
+  background-color:magenta;
+}
+
+.container {
+  margin-top: 34px;
+  display: flex;
+  overflow: hidden;
+  border-radius: 35px;
+}
+
+.card {
+  width: 340px;
+  border-radius: 0 30px 0 30px;
+  overflow: hidden;
+  box-shadow: black;
+  text-align: center;
+  margin-top: 20px;
+  margin-left: 70px;
+}
+
+img {
+  width: 240px;
+  height: 240px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+  border-radius: 20px;
+  margin-top:12px;
+}
+
+/* 💰 Fiyat kısmı */
+.price {
+  margin:8px;
+  top: 10px;
+  right: 120px;
+  background: white;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 0 15px 0 15px; 
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 2px 5px black;
+}
+.h{
+  text-align: left;
+  margin-left: 16px;
+}
+.print{
+  display: flex;
+  justify-content: space-between; /* Biri sola, biri sağa */
+  align-items: center;
+  margin-right: 15px;
+}
+.b{
+  box-shadow: black;
+  font-size: 11px;
+  background-color:black;
+  border-radius: 16px;
+  padding: 4px;
+  border-color: black;
+  margin-left: 17px;
+  margin-bottom: 13px;
+  color:white;
+}
+.bn{
+  box-shadow: black;
+  font-size: 11px;
+  background-color:black;
+  border-radius: 16px;
+  padding: 4px;
+  border-color: black;
+  margin-left: 17px;
+  color:white;
+  margin-top: 16px;
+}
+
+.button{
+  display: flex;
+  gap: 5px; 
+  flex-wrap: wrap; 
+}
+
+.cf{
+  display: flex;
+  justify-content: space-between; /* Biri sola, biri sağa */
+  align-items: center;
+}
+.c{
+  margin-left: 617px;
+  background-color: cadetblue;
+  padding:4px;
+  font-family: cursive;;
+}
+.f{
+  margin-right: 617px;
+  font-family:cursive;
+  background-color: black;
+  color: burlywood;
+  padding:4px;
+}
+#c1{
+  background-color: orangered;
+  margin-left: 12px;
+}
+#c2{
+  background-color:cadetblue;
+}
+#c3{
+  background-color:crimson;
+}
+#c4{
+  background-color:yellow;
+}
